@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Elemental Chronicles.sln"
+    "dotnet.defaultSolution": "Blades of Destiny II - Rise of Elements.sln"
 }

@@ -133,7 +133,7 @@ public class PlayerMovement : MonoBehaviour
 
         // Thêm lực roll
         float dir = transform.localScale.x;
-        _rb.velocity = new Vector2(_moveSpeed * 4 * dir, _rb.velocity.y);
+        _rb.velocity = new Vector2(_moveSpeed * 4 * dir, 0f);
     }
 
     public void ActiveCollider2D()
@@ -180,7 +180,16 @@ public class PlayerMovement : MonoBehaviour
         foreach (Collider2D enemy in hits)
         {
             Debug.Log("Attack Enemy");
-            GlobalMessagePipe.GetPublisher<EnemyHitMessage>().Publish(new EnemyHitMessage(_playerPresenter.PlayerDamage));
+
+            if (enemy.CompareTag("Enemy"))
+            {
+                GlobalMessagePipe.GetPublisher<EnemyHitMessage>().Publish(new EnemyHitMessage(_playerPresenter.PlayerDamage));
+            }
+            else if (enemy.CompareTag("Dummy"))
+            {
+                DummyStatus status = enemy.GetComponent<DummyStatus>();
+                status.TakeDamage();
+            }
         }
     }
 

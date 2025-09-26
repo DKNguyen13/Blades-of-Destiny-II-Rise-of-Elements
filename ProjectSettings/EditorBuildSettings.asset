@@ -11,4 +11,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/BossScene.unity
     guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Test.unity
+    guid: ea6c03f273beb7b4fa01b99d6bd2d0a2
+  - enabled: 1
+    path: Assets/Texture/BluBlu Games/2D Animated Skeletons/Scenes/SampleScene.unity
+    guid: a3f9cc442540ce347bb3d61ddc9312f6
   m_configObjects: {}

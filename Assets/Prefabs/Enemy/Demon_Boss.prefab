@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: 7109285836305382272}
   - component: {fileID: 2312173478916273430}
   - component: {fileID: 6625120474204590718}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: Demon_Boss
   m_TagString: Enemy
   m_Icon: {fileID: 0}
@@ -352,7 +352,7 @@ GameObject:
   - component: {fileID: 8632158302685987485}
   - component: {fileID: 5178328777418906985}
   - component: {fileID: 7488800828485041063}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: HpSystem
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -428,7 +428,7 @@ GameObject:
   - component: {fileID: 1989035817167975454}
   - component: {fileID: 47593519901131448}
   - component: {fileID: 1679630362976246681}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: HpBar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -501,7 +501,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8088102726318120734}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: GroundCheck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -535,7 +535,7 @@ GameObject:
   - component: {fileID: 7276346551472078770}
   - component: {fileID: 6738700790429919221}
   - component: {fileID: 6864958283628925786}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -634,7 +634,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7129854370679613926}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: AttackPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
